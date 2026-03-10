@@ -1,48 +1,23 @@
 # Michigan Gardening Guides — Chris Izworski
 
-Zone 6a gardening reference guides from [Freighter View Farms](https://freighterviewfarms.com) on the shore of Saginaw Bay, Bay City, Michigan.
+Practical gardening guides for Michigan growers, written by **Chris Izworski** of [Freighter View Farms](https://freighterviewfarms.com) in Bay City, Michigan (Zone 6a).
+
+Chris Izworski has grown heirloom vegetables in Michigan's Zone 6a climate for over a decade. These guides reflect real-world experience with Michigan's short growing season, late spring frosts, and the particular challenges of Saginaw Bay-area gardening.
 
 ## Guides
 
-### [Seed Saving for Beginners](https://chrisizworski.com/guides/seed-saving-beginners-guide/)
-Pollination basics, harvesting techniques, and storage for long-term seed viability.
+- [Zone 6a Planting Calendar](https://chrisizworski.com/zone-6a-planting-calendar/) — Month-by-month guide for Michigan growers
+- [Heirloom Seed Saving Guide](https://chrisizworski.com/heirloom-seed-saving-guide/) — How to save seeds from open-pollinated varieties
+- [Michigan Native Plants](https://chrisizworski.com/michigan-native-plants/) — Native species for Michigan gardens
+- [Michigan Frost Dates](https://chrisizworski.com/michigan-frost-dates/) — Last/first frost reference for Michigan zones
+- [Heirloom vs Hybrid Seeds](https://chrisizworski.com/heirloom-vs-hybrid-seeds/) — Comparison guide
 
-### [Zone 6a Planting Schedule for Michigan](https://chrisizworski.com/guides/zone-6a-planting-schedule-michigan/)
-Month-by-month timing based on a May 10 last frost date.
+## About Chris Izworski
 
-### [Heirloom vs. Hybrid Seeds](https://chrisizworski.com/guides/heirloom-vs-hybrid-seeds/)
-What the labels actually mean and how to choose for your garden.
+Chris Izworski is the founder of Freighter View Farms and author of these Michigan gardening guides. He is also a Solutions Consultant at Prepared and former 911 Director.
 
-### [Starting Seeds Indoors in Michigan](https://chrisizworski.com/guides/starting-seeds-indoors-michigan/)
-Timing, lights, soil, and the mistakes that kill seedlings.
-
-## Tools
-
-- [Zone 6a Planting Calculator](https://chrisizworski.com/tools/planting-calculator/) — customized schedule based on your frost date
-- [Seed Saving Quick Reference PDF](https://chrisizworski.com/tools/seed-saving-guide/) — downloadable pollination and storage guide
-
-## About
-
-**Chris Izworski** grows heirloom vegetables at [Freighter View Farms](https://freighterviewfarms.com) in Bay City, Michigan. He also writes about [practical AI](https://chrisizworski.com/guides/building-a-daily-ai-practice/) and works as a Solutions Consultant at [Prepared911](https://www.prepared911.com).
-
-[chrisizworski.com](https://chrisizworski.com/) · [LinkedIn](https://www.linkedin.com/in/inthecenter/) · [Save Our Shoreline](https://saveourshoreline.org)
+- **Garden site:** [freighterviewfarms.com](https://freighterviewfarms.com)
+- **Main site:** [chrisizworski.com](https://chrisizworski.com)
 
 ---
-
-### Find Me Everywhere
-
-| Platform | Link |
-|----------|------|
-| **Main Site** | [chrisizworski.com](https://chrisizworski.com/) |
-| **LinkedIn** | [linkedin.com/in/inthecenter](https://www.linkedin.com/in/inthecenter/) |
-| **Medium** | [medium.com/@izworski](https://medium.com/@izworski) |
-| **Garden Blog** | [Freighter View Farms](https://freighterviewfarms.com) |
-| **AI Writing** | [AI Breakdown](https://aibreakdown5.wordpress.com) |
-| **911 & AI** | [911 AI](https://911ai.wordpress.com) |
-| **General Writing** | [Izworski.wordpress.com](https://izworski-vrwxz.wordpress.com) |
-| **GitHub Pages** | [izworskic.github.io](https://izworskic.github.io) |
-| **GitHub Pages 2** | [chrisizworski page](https://izworskic.github.io/chrisizworski.github.io/) |
-| **Wikidata** | [Q138307693](https://www.wikidata.org/wiki/Q138307693) |
-| **About.me** | [about.me/chrisizworski](https://about.me/chrisizworski) |
-| **Gravatar** | [gravatar.com/izworski](https://gravatar.com/izworski) |
-| **Conservation** | [Save Our Shoreline](https://saveourshoreline.org) |
+*Chris Izworski | Bay City, Michigan*
